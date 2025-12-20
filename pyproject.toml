@@ -1,0 +1,29 @@
+[project]
+name = "linetrans"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+
+dependencies = [
+"torch==2.7.1",
+"torchvision",
+"torchaudio",
+"numpy<2",
+"pandas",
+"matplotlib",
+"pyyaml",
+"torchinfo",
+"tqdm"
+]
+
+[tool.uv.sources]
+torch = { index = "pytorch-cuda" }
+torchvision = { index = "pytorch-cuda" }
+torchaudio = { index = "pytorch-cuda" }
+
+
+[[tool.uv.index]]
+name = "pytorch-cuda"
+url = "https://download.pytorch.org/whl/cu128"
+explicit = true
