@@ -10,3 +10,4 @@ wheels/
 .venv
 logs/STAEformer-*
 CLAUDE.me.md
+tmodel/lightning_logs/*

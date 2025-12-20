@@ -14,7 +14,9 @@ dependencies = [
 "matplotlib",
 "pyyaml",
 "torchinfo",
-"tqdm"
+"tqdm",
+"pytorch-lightning==1.9.4",
+"torchmetrics>=0.3.0"
 ]
 
 [tool.uv.sources]

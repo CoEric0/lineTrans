@@ -6,7 +6,7 @@ import models
 import tasks
 import utils.callbacks
 import utils.data
-import utils.email
+# import utils.email
 import utils.logging
 
 
@@ -85,7 +85,7 @@ if __name__ == "__main__":
         default="supervised",
     )
     parser.add_argument("--log_path", type=str, default=None, help="Path to the output console log file")
-    parser.add_argument("--send_email", "--email", action="store_true", help="Send email when finished")
+    # parser.add_argument("--send_email", "--email", action="store_true", help="Send email when finished")
 
     temp_args, _ = parser.parse_known_args()
 
