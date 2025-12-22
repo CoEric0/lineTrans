@@ -131,9 +131,9 @@ class STAEFormerEncoder(nn.Module):
 
         x = torch.cat(features, dim=-1)  # (B, T, N, model_dim)
 
-        # Temporal attention (along time dimension)
-        for attn in self.attn_layers_t:
-            x = attn(x, dim=1)
+        # # Temporal attention (along time dimension)
+        # for attn in self.attn_layers_t:
+        #     x = attn(x, dim=1)
 
         # Spatial attention (along node dimension)
         for attn in self.attn_layers_s:
