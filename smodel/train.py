@@ -15,7 +15,7 @@ import copy
 
 from tqdm import tqdm
 
-sys.path.append("..")
+# sys.path.append("..")
 from lib.utils import (
     MaskedMAELoss,
     print_log,
@@ -25,7 +25,7 @@ from lib.utils import (
 )
 from lib.metrics import RMSE_MAE_MAPE
 from lib.data_prepare import get_dataloaders_from_index_data
-from smodel.STAEformer import STAEformer
+from STAEformer import STAEformer
 
 # ! X shape: (B, T, N, C)
 
@@ -245,7 +245,7 @@ if __name__ == "__main__":
     # ------------------------------- make log file ------------------------------ #
 
     now = datetime.datetime.now().strftime("%Y-%m-%d-%H-%M-%S")
-    log_path = f"../logs/"
+    log_path = f"./logs/"
     if not os.path.exists(log_path):
         os.makedirs(log_path)
     log = os.path.join(log_path, f"{model_name}-{dataset}-{now}.log")
@@ -272,7 +272,7 @@ if __name__ == "__main__":
 
     # --------------------------- set model saving path -------------------------- #
 
-    save_path = f"../saved_models/"
+    save_path = f"./saved_models/"
     if not os.path.exists(save_path):
         os.makedirs(save_path)
     save = os.path.join(save_path, f"{model_name}-{dataset}-{now}.pt")

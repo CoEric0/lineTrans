@@ -8,6 +8,6 @@ wheels/
 
 # Virtual environments
 .venv
-logs/STAEformer-*
+smodel/logs/STAEformer-*
 CLAUDE.me.md
 tmodel/lightning_logs/*
