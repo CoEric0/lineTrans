@@ -282,7 +282,8 @@ if __name__ == "__main__":
     if dataset in ("METRLA", "PEMSBAY"):
         criterion = MaskedMAELoss()
     elif dataset in ("PEMS03", "PEMS04", "PEMS07", "PEMS08"):
-        criterion = nn.HuberLoss()
+        # criterion = nn.HuberLoss()
+        criterion = MaskedMAELoss()
     else:
         raise ValueError("Unsupported dataset.")
 
