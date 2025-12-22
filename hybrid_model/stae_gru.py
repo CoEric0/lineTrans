@@ -100,8 +100,9 @@ class STAEGRU(nn.Module):
         features = self.encoder(x)  # (B, T, N, model_dim)
 
         # Reshape for GRU: (B, T, N, model_dim) -> (B*N, T, model_dim)
-        features = features.transpose(1, 2)  # (B, N, T, model_dim)
-        features = features.reshape(
+        # Use contiguous() and view() for better performance
+        features = features.transpose(1, 2).contiguous()  # (B, N, T, model_dim)
+        features = features.view(
             batch_size * self.num_nodes, self.in_steps, self.model_dim
         )
 
@@ -109,9 +110,9 @@ class STAEGRU(nn.Module):
         predictions = self.decoder(features)  # (B*N, out_steps)
 
         # Reshape back: (B*N, out_steps) -> (B, out_steps, N, 1)
-        predictions = predictions.reshape(batch_size, self.num_nodes, self.out_steps)
-        predictions = predictions.transpose(1, 2)  # (B, out_steps, N)
-        predictions = predictions.unsqueeze(-1)  # (B, out_steps, N, 1)
+        # Combine into single view operation for better performance
+        predictions = predictions.view(batch_size, self.num_nodes, self.out_steps)
+        predictions = predictions.transpose(1, 2).unsqueeze(-1)  # (B, out_steps, N, 1)
 
         return predictions
 
