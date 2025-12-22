@@ -1,0 +1,155 @@
+METRLA:
+  num_nodes: 207
+  in_steps: 12
+  out_steps: 12
+  batch_size: 16
+  max_epochs: 200
+  early_stop: 30
+
+  # STAEFormer encoder parameters
+  encoder_args:
+    steps_per_day: 288
+    input_dim: 3
+    input_embedding_dim: 24
+    tod_embedding_dim: 24
+    dow_embedding_dim: 24
+    spatial_embedding_dim: 0
+    adaptive_embedding_dim: 80
+    feed_forward_dim: 256
+    num_heads: 4
+    num_layers: 3
+    dropout: 0.1
+
+  # GRU decoder parameters
+  decoder_args:
+    gru_hidden_dim: 64
+
+PEMSBAY:
+  num_nodes: 325
+  in_steps: 12
+  out_steps: 12
+  batch_size: 16
+  max_epochs: 300
+  early_stop: 20
+
+  # STAEFormer encoder parameters
+  encoder_args:
+    steps_per_day: 288
+    input_dim: 3
+    input_embedding_dim: 24
+    tod_embedding_dim: 24
+    dow_embedding_dim: 24
+    spatial_embedding_dim: 0
+    adaptive_embedding_dim: 80
+    feed_forward_dim: 256
+    num_heads: 4
+    num_layers: 3
+    dropout: 0.1
+
+  # GRU decoder parameters
+  decoder_args:
+    gru_hidden_dim: 64
+
+PEMS03:
+  num_nodes: 358
+  in_steps: 12
+  out_steps: 12
+  batch_size: 16
+  max_epochs: 300
+  early_stop: 20
+
+  # STAEFormer encoder parameters
+  encoder_args:
+    steps_per_day: 288
+    input_dim: 3
+    input_embedding_dim: 24
+    tod_embedding_dim: 24
+    dow_embedding_dim: 24
+    spatial_embedding_dim: 0
+    adaptive_embedding_dim: 80
+    feed_forward_dim: 256
+    num_heads: 4
+    num_layers: 3
+    dropout: 0.1
+
+  # GRU decoder parameters
+  decoder_args:
+    gru_hidden_dim: 64
+
+PEMS04:
+  num_nodes: 307
+  in_steps: 12
+  out_steps: 12
+  batch_size: 16
+  max_epochs: 300
+  early_stop: 20
+
+  # STAEFormer encoder parameters
+  encoder_args:
+    steps_per_day: 288
+    input_dim: 3
+    input_embedding_dim: 24
+    tod_embedding_dim: 24
+    dow_embedding_dim: 24
+    spatial_embedding_dim: 0
+    adaptive_embedding_dim: 80
+    feed_forward_dim: 256
+    num_heads: 4
+    num_layers: 3
+    dropout: 0.1
+
+  # GRU decoder parameters
+  decoder_args:
+    gru_hidden_dim: 64
+
+PEMS07:
+  num_nodes: 883
+  in_steps: 12
+  out_steps: 12
+  batch_size: 16
+  max_epochs: 300
+  early_stop: 20
+
+  # STAEFormer encoder parameters
+  encoder_args:
+    steps_per_day: 288
+    input_dim: 3
+    input_embedding_dim: 24
+    tod_embedding_dim: 24
+    dow_embedding_dim: 24
+    spatial_embedding_dim: 0
+    adaptive_embedding_dim: 80
+    feed_forward_dim: 256
+    num_heads: 4
+    num_layers: 3
+    dropout: 0.1
+
+  # GRU decoder parameters
+  decoder_args:
+    gru_hidden_dim: 64
+
+PEMS08:
+  num_nodes: 170
+  in_steps: 12
+  out_steps: 12
+  batch_size: 16
+  max_epochs: 300
+  early_stop: 30
+
+  # STAEFormer encoder parameters
+  encoder_args:
+    steps_per_day: 288
+    input_dim: 3
+    input_embedding_dim: 24
+    tod_embedding_dim: 24
+    dow_embedding_dim: 24
+    spatial_embedding_dim: 0
+    adaptive_embedding_dim: 80
+    feed_forward_dim: 256
+    num_heads: 4
+    num_layers: 3
+    dropout: 0.1
+
+  # GRU decoder parameters
+  decoder_args:
+    gru_hidden_dim: 64
