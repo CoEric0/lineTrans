@@ -29,7 +29,7 @@ PEMSBAY:
   in_steps: 12
   out_steps: 12
   batch_size: 16
-  max_epochs: 300
+  max_epochs: 40
   early_stop: 20
 
   # STAEFormer encoder parameters
@@ -55,7 +55,7 @@ PEMS03:
   in_steps: 12
   out_steps: 12
   batch_size: 16
-  max_epochs: 300
+  max_epochs: 40
   early_stop: 20
 
   # STAEFormer encoder parameters
@@ -81,7 +81,7 @@ PEMS04:
   in_steps: 12
   out_steps: 12
   batch_size: 16
-  max_epochs: 300
+  max_epochs: 40
   early_stop: 20
 
   # STAEFormer encoder parameters
@@ -107,7 +107,7 @@ PEMS07:
   in_steps: 12
   out_steps: 12
   batch_size: 16
-  max_epochs: 300
+  max_epochs: 40
   early_stop: 20
 
   # STAEFormer encoder parameters
@@ -133,7 +133,7 @@ PEMS08:
   in_steps: 12
   out_steps: 12
   batch_size: 16
-  max_epochs: 300
+  max_epochs: 40
   early_stop: 30
 
   # STAEFormer encoder parameters
